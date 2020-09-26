@@ -28,7 +28,7 @@ All annotations are made in red.
 - Left mouse adds a circle, click again to increase its size.
 - Right mouse adds the word 'justify'.
 - Use a stylus to draw or write onto the page.
-- Right mouse is used to remove annotations,
+- Right mouse is used to remove annotations, by clicking on them,
   - including those made with a stylus! Each 'connected' use of the stylus is treated as a single annotation.
 
 ## Using mark schemes
