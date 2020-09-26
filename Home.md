@@ -6,6 +6,7 @@ Workflow:
 2. Place the raw scripts into a subfolder <code>./1_scripts/</code>
    - There should be precisely one pdf script per candidate.
 3. Run pdf-marker.py, press "Load scripts" and wait.
+   - You may need to <code>pip install -r requirements.txt</code>.
    - This will populate the folder <code>./2_workings/</code> where the program keeps all its internal data. Leave that folder alone!
 4. Annotate your pdfs - see below for annotation controls.
 5. Press "Output scripts", to write scripts plus annotations to <code>./3_output/</code>
