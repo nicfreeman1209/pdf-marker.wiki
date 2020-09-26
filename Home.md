@@ -74,7 +74,7 @@ The example in the repository has the structure:
 ```
 This corresponds to 3 questions, one per line.
 Q1 has three parts: a.i, a.ii and b, with part-marks 2, 1 and 5 available respectively.
-Q2 has one part and has 2 marks available (you must think of it as "no" parts).
+Q2 has one part and has 2 marks available (you might think of this as "no" parts).
 Q3 has two parts: a and b, with 2 and 3 marks available respectively.
 Each sub-part must be in the form <code>"xyz n"</code> where <code>xyz</code> is the name of the sub-part (no whitespaces allowed) and <code>n</code> is the number of marks available.
 Note that the final question does *not* have a comma at the end of its line, but all other questions do - json is fussy.
