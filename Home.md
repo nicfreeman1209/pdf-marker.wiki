@@ -12,6 +12,7 @@ Workflow:
 4. Annotate your pdfs - see below for annotation controls.
 5. Press "Output scripts", to write scripts plus annotations to <code>./3_outputs/</code>
    - The outputted file names will match those inputted in step 2.
+   - New outputs are generated for all scripts every time 'output scripts' is pressed.
    
 Optional: Before step 3, place a file called <code>fullmarks.json</code> next to pdf-marker.py.
 This file contains your mark scheme in a json format; when present it enables extra features related to marking and automated tallying/checking.
