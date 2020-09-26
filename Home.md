@@ -78,7 +78,7 @@ Q2 has no sub-parts and has 2 marks available.
 Q3 has two sub-parts: a and b, with 2 and 3 marks available respectively.
 Each sub-part must be in the form <code>"xyz n"</code> where <code>xyz</code> is the name of the sub-part (no whitespaces allowed) and <code>n</code> is the number of marks available.
 Note that the final question does *not* have a comma at the end of its line, but all other questions do - json is fussy.
-(Formally: its a json list of lists of strings, top level is the question number, second level is question sub-parts, strings as described above.)
+Formally: its a json list of lists of strings, top level is the question number, second level is question sub-parts, strings as described above.
 
 
 Mouse buttons 4 and 5 can be used to add forwards/backwards arrows, to indicate if work is marked out of order (right mouse to remove).
