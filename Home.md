@@ -54,7 +54,7 @@ Part-marks must be entered into the margin in the correct order.
 Precisely one tally point is expected for each question in the mark scheme, after all its part-marks.
 In between tally points, the number of times that part-marks are awarded should match the number of parts of the corresponding question.
 
-- Use the S key to add a vertical strike through a page, to indicate that all work on this page was marked.
+- Use the S key to add a vertical strike through a page, to indicate that all work on this page was marked. Press again to remove.
 - Use the W key to jump to the first candidate on which the checking currently fails. There will be a message explaining the reason.
 
 When there is space on the screen (i.e. if your screen is not in portrait mode), 
