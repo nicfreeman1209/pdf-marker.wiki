@@ -13,7 +13,7 @@ Workflow:
 5. Press "Output scripts", to write scripts plus annotations to <code>./3_output/</code>
    - The outputted file names will match those inputted in step 2.
    
-Optional: Before step 2, place a file called <code>fullmarks.json</code> next to pdf-marker.py.
+Optional: Before step 3, place a file called <code>fullmarks.json</code> next to pdf-marker.py.
 This file contains your mark scheme in a json format; it enables extra features related to marking and automated tallying/checking.
 See below for details.
 
