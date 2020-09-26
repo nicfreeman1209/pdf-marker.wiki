@@ -17,7 +17,7 @@ Optional: Before step 3, place a file called <code>fullmarks.json</code> next to
 This file contains your mark scheme in a json format; it enables extra features related to marking and automated tallying/checking.
 See below for details.
 
-If extra candidates need to be added later, simply place their pdfs into <code>./1_scripts/</code> and repeat step 3.
+If extra candidates need to be added later, simply place their pdfs into <code>./1_scripts/</code> and click 'Load scripts' again.
 Your existing work will not be overwritten.
 
 ## Annotation controls
