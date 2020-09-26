@@ -46,7 +46,7 @@ Within the margin you can:
 2. *no part-mark exceeds the available total for the corresponding part-question;*
 3. *all work has been marked.*
 
-*When you click 'Output scripts', each scripts will be checked against the above criteria.
+*When you click 'Output scripts', each script will be checked against the above criteria.
 If they do not all pass, you will automatically be taken to the first script that does not pass.
 If they do all pass, the annotated pdfs will be output, alongside various csv files containing candidate marks, part-marks and other useful information.*
 
