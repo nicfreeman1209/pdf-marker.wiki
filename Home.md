@@ -5,7 +5,7 @@ Workflow:
 1. Place <code>pdf-marker.py</code> into your working directory.
 2. Place the raw scripts into a subfolder <code>./1_scripts/</code>
    - There should be precisely one pdf script per candidate.
-3. Run <code>./python pdf-marker.py</code>, press "Load scripts" and wait.
+3. Run <code>python pdf-marker.py</code>, press "Load scripts" and wait.
    - Any error messages will be shown on the command line. You may need to <code>pip install -r requirements.txt</code>.
    - Loading scripts will create and populate the folder <code>./2_working/</code> where the program keeps all its internal data. Leave that folder alone!
    - Loading the scripts in takes some time, but it only has to be done once. It does not need to be repeated if you close the pdf-marker and later re-open it.
