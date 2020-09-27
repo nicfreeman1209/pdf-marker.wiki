@@ -2,7 +2,7 @@
 
 Workflow:
 
-1. Place <code>pdf-marker.py</code> into your working directory.
+1. Place <code>pdf-marker.py</code> into your working directory <code>./</code>.
 2. Place the raw scripts into a subfolder <code>./1_scripts/</code>.
    - There should be precisely one pdf script per candidate.
 3. Run <code>python pdf-marker.py</code>, press "Load scripts" and wait.
