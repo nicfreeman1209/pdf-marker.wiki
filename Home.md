@@ -38,7 +38,7 @@ All annotations are made in red.
 
 When a valid <code>fullmarks.json</code> file is present, additional features are enabled.
 A margin appears on each page, into which part-marks can be recorded.
-Within the margin you can:
+Within the margin there are different controls:
 - Use the left mouse to add/increase part-marks, right mouse to add a zero mark, right mouse to decrease/remove part-marks.
   - Use <code>shift</code> to add/remove in multiples of 5.
 - Use middle mouse to place tally points, right mouse to remove them.
