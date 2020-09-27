@@ -1,4 +1,4 @@
-I assume you have a functional Python 3 isntallation and a command line. The code should be fully portable between Windows/Linux/Mac.
+I assume you have a functional Python 3 isntallation (https://www.python.org/downloads/) and a command line. The code should be fully portable between Windows/Linux/Mac.
 
 ## Instructions for use
 
