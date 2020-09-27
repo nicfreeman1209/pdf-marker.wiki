@@ -26,7 +26,7 @@ Your existing work will not be overwritten.
 
 All annotations are made in red. 
 
-- Change page using A (forwards) and D (backwards)
+- Change page using D (forwards) and A (backwards)
   - Hold shift to skip to the next/previous candidate. Hold control to skip 5 pages or 5 candidates.
 - Left mouse adds a circle, click again to increase its size.
 - Right mouse adds the word 'justify'.
