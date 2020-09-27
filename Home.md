@@ -89,7 +89,7 @@ Formally: its a json list of lists of strings, top level index is the question n
 
 ## Troubleshooting
 
-Report bugs to the this repository, please attach the <code>pdf-marker.log</code> file.
+Report bugs to the this repository, for anything non-trivial please attach the <code>pdf-marker.log</code> file.
 
 To restart the process for a single candidate, close pdf-marker, go into <code>./2_workings/</code> and delete the subfolder corresponding to the candidate.
 Then run pdf-marker and load in the scripts again - existing work is not overwritten, but the deleted folder will be regenerated into a clean unannotated copy.
