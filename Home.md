@@ -65,6 +65,8 @@ When there is space on the screen (i.e. if your screen is not in portrait mode),
 text will display the current status of the current candidates marks, against the above criteria.
 If the checks do not pass, a message will explain why not.
 
+Mouse buttons 4 and 5 can be used to add forwards/backwards arrows, to indicate if work is marked out of order (right mouse to remove).
+
 ### Json format for mark schemes
 
 The json format required for the mark scheme is best illustrated by example.
@@ -84,10 +86,6 @@ This corresponds to 3 questions, one per line.
 Each part question must be in the form <code>"xyz n"</code> where <code>xyz</code> is the name of the sub-part (no whitespaces allowed) and <code>n</code> is the number of marks available.
 Note that the final question does *not* have a comma at the end of its line, but all other questions do - json is fussy.
 Formally: its a json list of lists of strings, top level index is the question number, second level index is question part, each string describes a part-question as explained above.
-
-
-Mouse buttons 4 and 5 can be used to add forwards/backwards arrows, to indicate if work is marked out of order (right mouse to remove).
-
 
 ## Troubleshooting
 
