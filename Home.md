@@ -33,6 +33,7 @@ All annotations are made in red.
 - Use a stylus to draw or write onto the page.
 - Right mouse is used to remove annotations, by clicking on them,
   - including those made with a stylus! Each 'connected' use of the stylus is treated as a single annotation.
+- Press C to clear all annotations from the current page.
 
 ## Using mark schemes
 
