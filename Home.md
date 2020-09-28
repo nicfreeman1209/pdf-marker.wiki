@@ -8,7 +8,9 @@ Workflow:
 2. Place the raw scripts into a subfolder <code>./1_scripts/</code>.
    - There should be precisely one pdf script per candidate.
 3. Run <code>python pdf-marker.py</code>, press "Load scripts" and wait.
-   - Any error messages will be shown on the command line. You may need to <code>pip install -r requirements.txt</code>.
+   - Any error messages will be shown on the command line. 
+     - You may need to <code>pip install -r requirements.txt</code>.
+     - You may need Poppler, installation instructions are on https://pypi.org/project/pdf2image/
    - Loading scripts will create the folder <code>./2_working/</code> where the program keeps all its internal data. Leave that folder alone!
    - Loading the scripts in takes some time, but it only has to be done once. It does not need to be repeated if you close the pdf-marker and later re-open it. Your current page is remembered.
 4. Annotate your pdfs - see below for annotation controls.
