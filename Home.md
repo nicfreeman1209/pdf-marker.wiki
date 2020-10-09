@@ -48,9 +48,10 @@ Within the margin there are different controls:
   - Each tally point automatically adds up all part-marks awarded since the previous tally point. 
 
 ***The important bit:** Part-marks will now be checked against the mark scheme, to ensure that:*
-1. *the correct number of parts are marked per question;* 
-2. *no part-mark exceeds the available total for the corresponding part-question;*
-3. *all work has been marked.*
+1. *the correct number of questions are marked per script;*
+2. *the correct number of parts are marked per question;* 
+3. *no part-mark exceeds the available total for the corresponding part-question;*
+4. *all pages have been marked.*
 
 *When you click 'Output scripts', each script will be checked against the above criteria.
 If they do not all pass, you will automatically be taken to the first script that does not pass.
