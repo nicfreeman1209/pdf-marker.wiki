@@ -10,7 +10,7 @@ Workflow:
 3. Run <code>python pdf-marker.py</code>, press "Load scripts" and wait.
    - Any error messages will be shown on the command line. 
      - You may need to <code>pip install -r requirements.txt</code>.
-     - You may need to install Poppler, [installation instructions](https://pypi.org/project/pdf2image/) (Poppler is a requirement of Python's pdf2image, but on some systems Poppler must be installed separately i.e. pip can't get that part).
+     - You may need to install Poppler, [installation instructions](https://pypi.org/project/pdf2image/). Poppler is a requirement of Python's pdf2image package, but _on most systems Poppler must be installed separately_ i.e. pip can't get that part.
    - Loading scripts will create the folder <code>./2_working/</code> where the program keeps all its internal data. Leave that folder alone!
    - Loading the scripts in takes some time, but it only has to be done once. It does not need to be repeated if you close the pdf-marker and later re-open it. Your current page is remembered.
 4. Annotate your pdfs - see below for annotation controls.
