@@ -37,7 +37,7 @@ All annotations are made in red.
   - including those made with a stylus! Each 'connected' use of the stylus is treated as a single annotation.
 - Press C to clear all annotations from the current page.
 
-## Using mark schemes
+## Using mark schemes, and checking
 
 When a valid <code>fullmarks.json</code> file is present, additional features are enabled.
 A margin appears on each page, into which part-marks can be recorded.
