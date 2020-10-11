@@ -14,8 +14,8 @@ Workflow:
    - Loading scripts will create the folder <code>./2_working/</code> where the program keeps all its internal data. Leave that folder alone!
    - Loading the scripts in takes some time, but it only has to be done once. It does not need to be repeated if you close the pdf-marker and later re-open it. Your current page is remembered.
 4. Annotate your pdfs - see below for annotation controls.
-5. Press "Output scripts", to write scripts plus annotations to <code>./3_outputs/</code>
-   - The outputted file names will match those inputted in <code>./1_scripts</code>. New outputs are generated for all scripts whenever 'output scripts' is pressed.
+5. Press "Output scripts", to write scripts plus annotations to <code>./3_outputs/</code>. The outputted file names will match those inputted in <code>./1_scripts</code>. 
+   - New outputs are generated for all scripts whenever 'output scripts' is pressed.
    
 Optional: Before step 3, place a file called <code>fullmarks.json</code> next to pdf-marker.py.
 This file contains your mark scheme in a json format; when present it enables extra features related to marking and automated tallying/checking.
