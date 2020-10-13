@@ -2,27 +2,27 @@ I assume you have a functional Python 3 installation (https://www.python.org/dow
 
 ## Instructions for use
 
-Workflow:
+Workflow, for a single batch of marking:
 
-1. Place <code>pdf-marker.py</code> into your working directory <code>./</code>.
-2. Place the raw scripts into a subfolder <code>./1_scripts/</code>.
+1. Run <code>pdf-marker.py</code>.
+     - You may need to <code>pip install -r requirements.txt</code>.
+     - You may need to install Poppler. Poppler is a requirement of Python's pdf2image package, but _Poppler itself must be installed separately_ i.e. pip can't install Poppler for you. See the [pdf2image installation instructions](https://pypi.org/project/pdf2image/) for how to get Poppler.
+2. Navigate as prompted to the folder containing your raw scripts. 
    - There should be precisely one pdf script per candidate.
-3. Run <code>python pdf-marker.py</code>, press "Load scripts" and wait.
+   - Loading scripts will create the subfolder <code>./_pdf-marker-internal/</code> where the program keeps all its internal data. Leave that folder alone!
+   - Loading the scripts in takes some time, but it only has to be done once. It does not need to be repeated if you close the pdf-marker and later         re-open it. 
    - Any error messages will be shown on the command line. 
-     - Do <code>pip install -r requirements.txt</code>.
-     - You need to install (or already have) Poppler. Poppler is a requirement of Python's pdf2image package, but _Poppler itself must be installed separately_ i.e. pip can't install Poppler for you. See the [pdf2image installation instructions](https://pypi.org/project/pdf2image/) for how to get Poppler.
-   - Loading scripts will create the folder <code>./2_working/</code> where the program keeps all its internal data. Leave that folder alone!
-   - Loading the scripts in takes some time, but it only has to be done once. It does not need to be repeated if you close the pdf-marker and later re-open it. Your current page is remembered.
 4. Annotate your pdfs - see below for annotation controls.
-5. Press "Output scripts", to write scripts plus annotations to <code>./3_outputs/</code>. The outputted file names will match those inputted in <code>./1_scripts</code>. 
+5. Press "Output scripts", and choose your output dir.
    - New outputs are generated for all scripts whenever 'output scripts' is pressed.
-   
-Optional: Before step 3, place a file called <code>fullmarks.json</code> next to pdf-marker.py.
-This file contains your mark scheme in a json format; when present it enables extra features related to marking and automated tallying/checking.
+
+Optional: Before step 2, place a file called <code>fullmarks.json</code> in the same folder as your scripts. This file contains your mark scheme in a json format; when present it enables extra features related to marking and automated tallying/checking.
 See below for details.
 
-If extra candidates need to be added later, simply place their pdfs into <code>./1_scripts/</code> and click 'Load scripts' again.
-Your existing work will not be overwritten.
+  - If extra candidates need to be added mid-way through marking, simply place their pdfs into the same scripts folder, and use the "Input Scripts" button to reload the folder. Your existing work will not be overwritten.
+  - You can close and later return to pdf-marker at any time. Your current page will be remembered.  
+  - You can work through multiple independent sets of marking at the different times. Use the "Input Scripts" button to switch between the directories in which your sets of scripts are stored. 
+
 
 ## Annotation controls
 
