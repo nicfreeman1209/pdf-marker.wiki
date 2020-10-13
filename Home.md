@@ -7,8 +7,7 @@ Workflow, for a single batch of marking:
 1. Run <code>pdf-marker.py</code>.
      - Any error messages will be shown on the command line. 
      - You may need to <code>pip install -r requirements.txt</code>.
-     - You may need to install Poppler. Poppler is a requirement of Python's pdf2image package, but _Poppler itself must be installed separately_  
-i.e. pip can't install Poppler for you. See the [pdf2image installation instructions](https://pypi.org/project/pdf2image/) for how to get Poppler.
+     - You may need to install Poppler. Poppler is a requirement of Python's pdf2image package, but _Poppler itself must be installed separately_ i.e. pip can't install Poppler for you. See the [pdf2image installation instructions](https://pypi.org/project/pdf2image/) for how to get Poppler.
 2. Navigate as prompted to the folder containing your raw scripts. 
    - There should be precisely one pdf script per candidate.
    - Loading the scripts in takes some time, but it only has to be done once. Also, once the scripts are loaded in, your current page will be remembered.  
