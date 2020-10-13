@@ -9,7 +9,6 @@ Workflow, for a single batch of marking:
      - You may need to install Poppler. Poppler is a requirement of Python's pdf2image package, but _Poppler itself must be installed separately_ i.e. pip can't install Poppler for you. See the [pdf2image installation instructions](https://pypi.org/project/pdf2image/) for how to get Poppler.
 2. Navigate as prompted to the folder containing your raw scripts. 
    - There should be precisely one pdf script per candidate.
-   - Loading scripts will create the subfolder <code>./_pdf-marker-internal/</code> where the program keeps all its internal data. Leave that folder alone!
    - Loading the scripts in takes some time, but it only has to be done once. Also, once the scripts are loaded in, your current page will be remembered.  
    - Any error messages will be shown on the command line. 
 4. Annotate your pdfs - see below for annotation controls.
@@ -93,6 +92,8 @@ Formally: its a json list of lists of strings, top level index is the question n
 ## Troubleshooting
 
 Report bugs to the this repository, for anything non-trivial please attach the <code>pdf-marker.log</code> file.
+
+Loading scripts will create the subfolder <code>./_pdf-marker-internal/</code> where the program keeps all its internal data. In normal usage, leave that folder alone!
 
 To restart the process for a single candidate, close pdf-marker, go into <code>./_pdfmarker-internal/</code> and delete the subfolder corresponding to the candidate.
 Then run pdf-marker and load in the scripts again - existing work is not overwritten, but the deleted folder will be regenerated into a clean unannotated copy.
