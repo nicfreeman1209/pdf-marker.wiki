@@ -10,7 +10,7 @@ Workflow, for a single batch of marking:
 2. Navigate as prompted to the folder containing your raw scripts. 
    - There should be precisely one pdf script per candidate.
    - Loading scripts will create the subfolder <code>./_pdf-marker-internal/</code> where the program keeps all its internal data. Leave that folder alone!
-   - Loading the scripts in takes some time, but it only has to be done once. It does not need to be repeated if you close the pdf-marker and later         re-open it. Once the scripts are loaded in and you start marking, your current page will always be remembered.  
+   - Loading the scripts in takes some time, but it only has to be done once. Also, once the scripts are loaded in, your current page will be remembered.  
    - Any error messages will be shown on the command line. 
 4. Annotate your pdfs - see below for annotation controls.
 5. Press "Output scripts", and choose your output dir.
