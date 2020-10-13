@@ -19,10 +19,10 @@ Workflow, for a single batch of marking:
 Optional: Before step 2, place a file called <code>fullmarks.json</code> in the same folder as your scripts. This file contains your mark scheme in a json format; when present it enables extra features related to marking and automated tallying/checking.
 See below for details.
 
-For more complicated usage:
+### More complicated use cases
   - If extra candidates need to be added mid-way through marking, simply place their pdfs into the same scripts folder, and use the "Input Scripts" button to reload the folder. Your existing work will not be overwritten.
   - You can work through multiple independent sets of marking. Use the "Input Scripts" button to switch between the directories in which your sets of scripts are stored. 
-  - If there are multiple markers (e.g. one for each question) just pass the scripts dir, including <code>./_pdf-marker-internal/</code>, between markers as appropriate. 
+  - If there are multiple markers (e.g. one for each question) just pass the scripts dir, including <code>./_pdf-marker-internal/</code>, manually between markers as appropriate. 
 
 ## Annotation controls
 
