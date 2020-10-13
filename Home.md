@@ -94,8 +94,8 @@ Formally: its a json list of lists of strings, top level index is the question n
 
 Report bugs to the this repository, for anything non-trivial please attach the <code>pdf-marker.log</code> file.
 
-To restart the process for a single candidate, close pdf-marker, go into <code>./2_workings/</code> and delete the subfolder corresponding to the candidate.
+To restart the process for a single candidate, close pdf-marker, go into <code>./_pdfmarker-internal/</code> and delete the subfolder corresponding to the candidate.
 Then run pdf-marker and load in the scripts again - existing work is not overwritten, but the deleted folder will be regenerated into a clean unannotated copy.
-To fully restart the process delete the whole <code>./2_workings/</code> folder. 
+To fully restart the process delete the whole <code>./_pdfmarker-internal/</code> folder. 
 
 
