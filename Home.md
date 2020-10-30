@@ -62,12 +62,11 @@ In between tally points, the number of times that part-marks are awarded should 
 
 - Use the S key to add a vertical strike through a page, to indicate that all work on this page was marked. Press again to remove.
 - Use the W key to jump to the first candidate on which the checking currently fails. There will be a message explaining the reason.
+- Mouse buttons 4 and 5 can be used to add forwards/backwards arrows, to indicate if work is marked out of order (right mouse to remove).
 
 When there is space on the screen (i.e. if your screen is not in portrait mode), 
 text will display the current status of the current candidates marks, against the above criteria.
 If the checks do not pass, a message will explain why not.
-
-Mouse buttons 4 and 5 can be used to add forwards/backwards arrows, to indicate if work is marked out of order (right mouse to remove).
 
 ### Json format for mark schemes
 
