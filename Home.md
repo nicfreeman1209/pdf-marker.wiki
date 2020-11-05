@@ -56,8 +56,8 @@ Within the margin there are different controls:
 If they do not all pass, you will automatically be taken to the first script that does not pass.
 If they do all pass, the annotated pdfs will be output, alongside various csv files containing candidate marks, part-marks and other useful information.*
 
-Part-marks must be entered into the margin in the correct order. 
-Precisely one tally point is expected for each question in the mark scheme, after all its part-marks.
+Part-marks and tally points must be entered into the margin in the correct order. 
+Precisely one tally point is expected for each part-question in the mark scheme, after all its part-marks.
 In between tally points, the number of times that part-marks are awarded should match the number of parts of the corresponding question.
 
 - Use the S key to add a vertical strike through a page, to indicate that all work on this page was marked. Press again to remove.
