@@ -8,8 +8,8 @@ Workflow, for a single batch of marking:
      - Any error messages will be shown on the command line. 
      - You may need to <code>pip install -r requirements.txt</code>.
 2. Navigate as prompted to the folder containing your raw scripts. 
-   - There should be precisely one pdf script per candidate.
-   - Loading the scripts in takes some time, but it only has to be done once. Also, once the scripts are loaded in, your current page will be remembered.  
+   - Your folder should contain precisely one pdf script per candidate.
+   - Once the scripts are loaded in, your current page will be remembered.  
 4. Annotate your pdfs - see below for annotation controls.
 5. Press "Output scripts", and choose your output dir.
    - New outputs are generated for all scripts whenever 'output scripts' is pressed.
