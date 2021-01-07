@@ -21,14 +21,14 @@ See below for details.
 
 All annotations are made in red. The keybinds & mouse:
 
-- **D, A**: change page (forwards & backwards).
-  - \+ shift: skip to next/previous candidate. 
-  - \+ control: skip 5 pages or 5 candidates.
+- **<code>D</code>, <code>A</code>**: change page (forwards & backwards).
+  - \+ `shift`: skip to next/previous candidate. 
+  - \+ `control`: skip 5 pages or 5 candidates.
 - **Left mouse**: adds a circle, click again to increase its size.
 - **Right mouse**: add the word 'justify', when click is in empty space.
 - **Right mouse**: remove annotations, by clicking on them.
 - **Stylus**: draw or write onto the page. Each 'connected' use of the stylus is treated as a single annotation.
-- **C**: clear all annotations from the current page.
+- **`C`**: clear all annotations from the current page.
 
 ## Using mark schemes, and checking
 
@@ -55,8 +55,8 @@ Each tally point automatically adds up all part-marks awarded since the previous
 In between tally points, the number of times that part-marks are awarded should match the number of parts of the corresponding question.
 
 ### Extra annotation controls for marking:
-- **S**: add or remove a vertical strike through a page.
-- **W**: jump to the first candidate on which the checking currently fails. There will be a message explaining the reason.
+- **`S`**: add or remove a vertical strike through a page.
+- **`W`**: jump to the first candidate on which the checking currently fails. There will be a message explaining the reason.
 - **Left mouse**: within margin, add/increase part-marks
 - **Middle mouse**: within margin, place a tally point. 
 - **Right mouse**: within margin, add a zero mark, or decrease/remove part-marks and tally points.
