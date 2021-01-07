@@ -22,8 +22,8 @@ See below for details.
 All annotations are made in red. The keybinds & mouse:
 
 - **D, A**: change page (forwards & backwards).
-  - + shift: skip to next/previous candidate. 
-  - + control: skip 5 pages or 5 candidates.
+  - \+ shift: skip to next/previous candidate. 
+  - \+ control: skip 5 pages or 5 candidates.
 - **Left mouse**: adds a circle, click again to increase its size.
 - **Right mouse**: add the word 'justify', when click is in empty space.
 - **Right mouse**: remove annotations, by clicking on them.
@@ -60,7 +60,7 @@ In between tally points, the number of times that part-marks are awarded should 
 - **Left mouse**: within margin, add/increase part-marks
 - **Middle mouse**: within margin, place a tally point. 
 - **Right mouse**: within margin, add a zero mark, or decrease/remove part-marks and tally points.
-  - + <code>shift</code> to add/remove in multiples of 5.
+  - \+ <code>shift</code> to add/remove in multiples of 5.
 - **Mouse buttons 4 and 5**: add forwards/backwards arrows, to indicate if work is marked out of order.
 
 ### Json format for mark schemes
