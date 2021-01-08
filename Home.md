@@ -28,7 +28,7 @@ See below for details.
 | `Right mouse` <br> (empty space) | add 'justify' | |
 | `Right mouse` <br> (on annotation) | remove or shrink existing annotation | |
 | `Mouse buttons 4/5` | add forwards/backwards arrow | suggested usage: to indicate if work is out of order | |
-| `C` | clear all annotations from the current page | |
+| `C` | clear all annotations on current page | |
 
 When automated tallying is enabled, a margin is displayed. Within that margin:
 | | | |
@@ -37,7 +37,7 @@ When automated tallying is enabled, a margin is displayed. Within that margin:
 | `Middle mouse` | place a tally point | | 
 | `Right mouse` <br> (empty space) | add a zero part-mark | | 
 | `Right mouse` <br> (on annotation) | decrease/remove part-marks and tally points <br> | \+ <code>shift</code>: decrease/remove by 5 marks |
-| `W` | jump to first candidate for which checking <br> currently fails | |
+| `W` | jump to first candidate for which checking currently fails | |
 
 Stylus is supported, to draw or write onto the page. Each 'connected' use of the stylus is treated as a single annotation. 
 Pressure sensitivity is currently not supported.
