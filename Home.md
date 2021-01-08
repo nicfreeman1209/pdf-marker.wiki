@@ -10,7 +10,7 @@ I assume you have a functional Python 3 installation (https://www.python.org/dow
 
 Here the workflow, for a single batch of marking:
 
-1. Run <code>pdf-marker.py</code>.
+1. Run <code>python pdf-marker.py</code>.
      - Any error messages will be shown on the command line. 
      - You may need to <code>pip install -r requirements.txt</code>.
 2. Navigate as prompted to the folder containing your raw scripts. 
