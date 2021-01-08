@@ -14,26 +14,38 @@ Workflow, for a single batch of marking:
 5. Press "Output scripts", and choose your output dir.
    - New outputs are generated for all scripts whenever 'output scripts' is pressed.
 
-Optional: Place a file called <code>fullmarks.json</code> in the same folder as your scripts. This file contains your mark scheme in a json format; when present it enables extra features related to marking and automated tallying/checking.
+Optional: Place a file called <code>fullmarks.json</code> in the same folder as your scripts. This file contains your mark scheme in a json format; when present it enables extra features related to marking and automated tallying, which comes with some automated checking.
 See below for details.
 
 ## Annotation controls
 
-All annotations are made in red. The keybinds & mouse:
+| keybind / mouse | function | modifiers |
+| --- | --- | ---- |
+|`D` | next page   | \+ `shift`: skip to next candidate <br>   \+ `control`: skip 5 pages or 5 candidates |
+| `A` | previous page | \+ `shift`: skip to previous candidate <br>   \+ `control`: skip 5 pages or 5 candidates |
+| `S` | toggle strike mark | |
+| `Left mouse` | add circle | on existing circle, `left/right mouse`: increase/decrease size |
+| `Right mouse` <br> (empty space) | add 'justify' | |
+| `Right mouse` <br> (on annotation) | remove or shrink existing annotation | |
+| `Mouse buttons 4/5` | add forwards/backwards arrow | suggested usage: to indicate if work is out of order | |
+| `C` | clear all annotations from the current page | |
 
-- **<code>D</code>, <code>A</code>**: change page (forwards & backwards).
-  - \+ `shift`: skip to next/previous candidate. 
-  - \+ `control`: skip 5 pages or 5 candidates.
-- **Left mouse**: adds a circle, click again to increase its size.
-- **Right mouse**: add the word 'justify', when click is in empty space.
-- **Right mouse**: remove annotations, by clicking on them.
-- **Stylus**: draw or write onto the page. Each 'connected' use of the stylus is treated as a single annotation.
-- **`C`**: clear all annotations from the current page.
+When automated tallying is enabled, a margin is displayed. Within that margin:
+| | | |
+| --- | --- | ---- |
+| `Left mouse`  | place part-mark | on existing part-mark, `left/right mouse`: increase/decrease part-marks <br> \+ <code>shift</code>: add/increase/decrease by 5 marks|
+| `Middle mouse` | place a tally point | | 
+| `Right mouse` <br> (empty space) | add a zero part-mark | | 
+| `Right mouse` <br> (on annotation) | decrease/remove part-marks and tally points <br> | \+ <code>shift</code>: decrease/remove by 5 marks |
+| `W` | jump to first candidate for which checking <br> currently fails | |
 
-## Using mark schemes, and checking
+Stylus is supported, to draw or write onto the page. Each 'connected' use of the stylus is treated as a single annotation. 
+Pressure sensitivity is currently not supported.
+
+## Mark schemes and automated tallying
 
 When a valid <code>fullmarks.json</code> file is present, additional features are enabled.
-A margin appears on each page, into which part-marks can be recorded.
+A margin appears on each page, into which part-marks can be recorded, alongside tally points.
 
 ***The important bit:** Part-marks will now be checked against the mark scheme, to ensure that:*
 1. *the correct number of questions are marked per script;*
@@ -41,7 +53,7 @@ A margin appears on each page, into which part-marks can be recorded.
 3. *no part-mark exceeds the available total for the corresponding part-question;*
 4. *all pages have been marked.*
 
-*When you click 'Output scripts', each script will be checked against the above criteria.
+*Now, when you click 'Output scripts', each script will be checked against the above criteria.
 If they do not all pass, you will automatically be taken to the first script that does not pass.
 If they do all pass, the annotated pdfs will be output, alongside various csv files containing candidate marks, part-marks and other useful information.*
 
@@ -53,15 +65,6 @@ Part-marks and tally points must be entered into the margin in the correct order
 Precisely one tally point is expected for each question in the mark scheme, after all its part-marks.
 Each tally point automatically adds up all part-marks awarded since the previous tally point.
 In between tally points, the number of times that part-marks are awarded should match the number of parts of the corresponding question.
-
-### Extra annotation controls for marking:
-- **`S`**: add or remove a vertical strike through a page.
-- **`W`**: jump to the first candidate on which the checking currently fails. There will be a message explaining the reason.
-- **Left mouse**: within margin, add/increase part-marks
-- **Middle mouse**: within margin, place a tally point. 
-- **Right mouse**: within margin, add a zero mark, or decrease/remove part-marks and tally points.
-  - \+ <code>shift</code> to add/remove in multiples of 5.
-- **Mouse buttons 4 and 5**: add forwards/backwards arrows, to indicate if work is marked out of order.
 
 ### Json format for mark schemes
 
