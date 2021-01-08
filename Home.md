@@ -1,8 +1,14 @@
-I assume you have a functional Python 3 installation (https://www.python.org/downloads/) and a command line. The code should be fully portable between Windows/Linux/Mac. It was tested against Python 3.8, less recent Pythons might also work.
+# pdf-marker
+
+<img src="https://user-images.githubusercontent.com/14160941/94352010-8c3e9b00-0057-11eb-8acc-48d1dad72b9e.png" width="1000"><br>
+This software aimed at efficient exam style marking, *with few annotations* needed beyond the scores.
+
 
 ## Instructions for use
 
-Workflow, for a single batch of marking:
+I assume you have a functional Python 3 installation (https://www.python.org/downloads/) and a command line. The code should be fully portable between Windows/Linux/Mac. It was tested against Python 3.8, less recent Pythons might also work.
+
+Here the workflow, for a single batch of marking:
 
 1. Run <code>pdf-marker.py</code>.
      - Any error messages will be shown on the command line. 
@@ -14,7 +20,7 @@ Workflow, for a single batch of marking:
 5. Press "Output scripts", and choose your output dir.
    - New outputs are generated for all scripts whenever 'output scripts' is pressed.
 
-Optional: Place a file called <code>fullmarks.json</code> in the same folder as your scripts. This file contains your mark scheme in a json format. When present it enables extra features related to marking and automated tallying/checking.
+To enable scoring and tallying, you place a file called <code>fullmarks.json</code> in the same folder as your scripts. This file contains your mark scheme in a json format. When present it enables extra features related to marking and automated tallying/checking.
 See below for details.
 
 ## Annotation controls
