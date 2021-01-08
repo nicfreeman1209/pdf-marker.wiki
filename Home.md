@@ -14,7 +14,7 @@ Workflow, for a single batch of marking:
 5. Press "Output scripts", and choose your output dir.
    - New outputs are generated for all scripts whenever 'output scripts' is pressed.
 
-Optional: Place a file called <code>fullmarks.json</code> in the same folder as your scripts. This file contains your mark scheme in a json format; when present it enables extra features related to marking and automated tallying, which comes with some automated checking.
+Optional: Place a file called <code>fullmarks.json</code> in the same folder as your scripts. This file contains your mark scheme in a json format. When present it enables extra features related to marking and automated tallying and checking.
 See below for details.
 
 ## Annotation controls
