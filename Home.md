@@ -82,7 +82,7 @@ This corresponds to 3 questions, one per line.
 - Q2 has one part and has 2 marks available (you might think of this as "no" parts).
 - Q3 has two parts: a and b, with 2 and 3 marks available respectively.
 
-Each part question must be in the form <code>"xyz n"</code> where <code>xyz</code> is the name of the sub-part (no whitespaces allowed) and <code>n</code> is the number of marks available.
+Each part question must be in the form <code>"xyz n"</code> where <code>xyz</code> is the name of the sub-part (no whitespaces allowed) and <code>n</code> is the number of part-marks available for this sub-part.
 Note that the final question does *not* have a comma at the end of its line, but all other questions do - json is fussy.
 Formally: its a json list of lists of strings, top level index is the question number, second level index is question part, each string describes a part-question as explained above.
 
