@@ -33,7 +33,7 @@ See below for details.
 When automated tallying is enabled, a margin is displayed. Within that margin:
 | | | |
 | --- | --- | ---- |
-| `Left mouse`  | place part-mark | on existing part-mark, `left/right mouse`: increase/decrease part-marks <br> \+ <code>shift</code>: add/increase/decrease by 5 marks|
+| `Left mouse`  | place part-mark | on existing part-mark: <br> `left/right mouse`: increase/decrease part-marks <br> \+ <code>shift</code>: add/increase/decrease by 5 marks|
 | `Middle mouse` | place a tally point | | 
 | `Right mouse` <br> (empty space) | add a zero part-mark | | 
 | `Right mouse` <br> (on annotation) | decrease/remove part-marks and tally points <br> | \+ <code>shift</code>: decrease/remove by 5 marks |
